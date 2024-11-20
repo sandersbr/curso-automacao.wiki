@@ -1,10 +1,9 @@
-Welcome to the curso-automacao wiki!
+# Welcome to the curso-automacao wiki!
+### Fortaleza, 20 de Novembro de 2024
 
 -------------------------------------------------------------------------
-Fortaleza, 20 de Novembro de 2024
+# APRESENTAÇÃO 
 -------------------------------------------------------------------------
-
-APRESENTAÇÃO 
 
 Treinamento:
 - Automação de testes com selenium webdriver em java
@@ -20,7 +19,7 @@ Veremos:
 
 
 -------------------------------------------------------------------------
-O QUE É O SELENIUM WEB DRIVER
+# O QUE É O SELENIUM WEB DRIVER
 -------------------------------------------------------------------------
 
 No inicio era um plugin;
@@ -50,7 +49,7 @@ https://www.w3.org/TR/webdriver/
 
 
 -------------------------------------------------------------------------
- o que eu preciso para o nosso ambiente de testes?
+# O que eu preciso para o nosso ambiente de testes?
 -------------------------------------------------------------------------
 
 
