@@ -3,6 +3,8 @@ documento do tipo: operacionalizar
 Neste documento você encontrará instruções para operacionalizar seu ambiente de trabalho para trabalhar com testes estes automatizados utilizando o Selenium Webdriver com a linguagem de programação JAVA.
 
 ### ATENÇÃO
+***
+
 
 Para executar a próxima aula:
 
@@ -15,6 +17,8 @@ Para executar a próxima aula:
 4) Iremos baixar um software chamado ChromeDriver, ele precisa estar na mesma versão do seu navegador Chrome, caso contrário, não funcionará!
 
 ### Downloads e dependências - Apêndice
+***
+
 
 **Java JDK Link**
 
