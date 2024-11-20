@@ -2,6 +2,8 @@
 
 Fortaleza, 20 de Novembro de 2024
 
+Este documento tem o proprosito de 
+
 # APRESENTAÇÃO 
 
 Treinamento:
