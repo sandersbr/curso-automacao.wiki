@@ -22,9 +22,13 @@ Para executar a próxima aula:
 quarta-feira, 20 de novembro de 2024
 
 Browser Google Chrome
+
 https://support.google.com/chrome/answer/95346?hl=pt-br&co=GENIE.Platform%3DDesktop&oco=0
+
 https://www.google.com/chrome/
+
 https://chromeenterprise.google/intl/pt_BR/browser/download/#windows-tab
+
 VERSÃO DO CHROME: 131.0.6778.86
 
 ![image](https://github.com/user-attachments/assets/877787da-347e-4e5f-ae86-7c3fd4dae8d7)
