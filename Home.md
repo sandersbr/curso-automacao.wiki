@@ -36,12 +36,21 @@ O que eu preciso para o nosso ambiente de testes?
     • o que eu preciso instalar na minha maquina para que eu esteja pronto para escrever os meus scripts.
 
 https://www.selenium.dev/pt-br/
+
 https://www.w3.org/TR/webdriver/
 
 # O que eu preciso para o nosso ambiente de testes?
 
+ATENÇÃO
+
+Para executar a próxima aula:
+1) Desabilite firewall, antivirus e proxies
+2) Copie exatamente o código que eu demonstro no vídeo
+3) Se qualquer coisa ficar vermelha, faça o seguinte: Clique com o botão direito do mouse no arquivo pom.xml, depois vá em Maven e por fim clique em Reload Project
+4) Iremos baixar um software chamado ChromeDriver, ele precisa estar na mesma versão do seu navegador Chrome, caso contrário, não funcionará!
 
 
+# Download e Dependências
 
 
 
