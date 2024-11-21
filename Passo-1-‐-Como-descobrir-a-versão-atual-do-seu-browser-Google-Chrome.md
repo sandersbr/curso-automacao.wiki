@@ -1,0 +1,18 @@
+# Como descobrir a versão atual do seu browser Google Chrome
+
+abra o seu browser google chrome
+
+clique no ícode de 3 bolinhas, localizado no canto superior direito
+
+clique em Ajuda
+
+clique em Sobre o Google Chrome
+
+será redirecionado para a página chrome://settings/help
+
+será exibida a informação da versão do chrome
+
+**exemplo:** Versão 130.0.6723.59 (versão oficial) 64 bits
+
+
+![image](https://github.com/user-attachments/assets/ef03ef23-0207-4fe9-a7f3-b4c52f35d980)
