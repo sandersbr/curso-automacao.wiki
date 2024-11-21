@@ -21,7 +21,7 @@ Para executar a próxima aula:
 
 quarta-feira, 20 de novembro de 2024
 
-Browser Google Chrome
+**Browser Google Chrome**
 
 https://support.google.com/chrome/answer/95346?hl=pt-br&co=GENIE.Platform%3DDesktop&oco=0
 
@@ -32,6 +32,14 @@ https://chromeenterprise.google/intl/pt_BR/browser/download/#windows-tab
 VERSÃO DO CHROME: 131.0.6778.86
 
 ![image](https://github.com/user-attachments/assets/877787da-347e-4e5f-ae86-7c3fd4dae8d7)
+
+Webdriver
+
+https://www.selenium.dev/downloads/
+
+
+
+![image](https://github.com/user-attachments/assets/894ef959-2abe-47a1-86f3-383607da8358)
 
 
 ### Downloads e dependências - Apêndice
