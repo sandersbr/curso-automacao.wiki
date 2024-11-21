@@ -17,3 +17,10 @@ será exibida a informação da versão do chrome
 
 
 ![image](https://github.com/user-attachments/assets/ef03ef23-0207-4fe9-a7f3-b4c52f35d980)
+
+
+![image](https://github.com/user-attachments/assets/5e1c1225-f935-45a7-96fc-39c0fbd1cf42)
+
+
+
+
