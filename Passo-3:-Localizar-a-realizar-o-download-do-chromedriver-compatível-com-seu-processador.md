@@ -39,5 +39,6 @@ de		https://storage.googleapis.com/chrome-for-testing-public/131.0.6778.85/win64
 para		https://storage.googleapis.com/chrome-for-testing-public/131.0.6778.85/win64/chromedriver-win64.zip
 
 
+![image](https://github.com/user-attachments/assets/e69f8c55-4179-4a99-a004-867c4917531c)
 
 
