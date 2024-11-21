@@ -22,5 +22,8 @@ será exibida a informação da versão do chrome
 ![image](https://github.com/user-attachments/assets/5e1c1225-f935-45a7-96fc-39c0fbd1cf42)
 
 
+![image](https://github.com/user-attachments/assets/c37210dc-1b14-44d0-9a01-b4c4ee95dc8e)
+
+
 
 
