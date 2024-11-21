@@ -1,0 +1,1 @@
+Passo 1.4 - Descompactar o arquivo chromedriver.exe e mover para a pasta do seu projeto
